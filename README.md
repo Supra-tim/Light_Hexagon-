@@ -19,8 +19,7 @@ R : Restart
 ESC :close Quit
 
 
-Install:
-pip install pygame
-Run:
-python light_hexagon.py
+Install: pip install pygame
+
+Run: python light_hexagon.py
 

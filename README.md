@@ -1,6 +1,7 @@
 # Light_Hexagon-
 A game for Timepass
-"""
+
+
 Rules:
 - The simulation starts with one ray.
 - A ray travels from the centre to the hexagon boundary.
@@ -18,4 +19,4 @@ Install:
 pip install pygame
 Run:
 python light_hexagon.py
-"""
+

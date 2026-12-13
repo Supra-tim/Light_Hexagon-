@@ -12,8 +12,11 @@ Rules:
 
 Controls:
 SPACE : Pause / resume
+
 R : Restart
+
 ESC :close Quit
+
 
 Install:
 pip install pygame

@@ -11,6 +11,7 @@ Rules:
 - The simulation stops when 100 rays have been created.
 
 Controls:
+
 SPACE : Pause / resume
 
 R : Restart

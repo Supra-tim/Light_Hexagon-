@@ -11,9 +11,9 @@ Rules:
 - The simulation stops when 100 rays have been created.
 
 Controls:
-SPACE       Pause / resume
-R           Restart
-ESC / close Quit
+SPACE : Pause / resume
+R : Restart
+ESC :close Quit
 
 Install:
 pip install pygame
